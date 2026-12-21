@@ -1,0 +1,13 @@
+# API 키가 들어 있으므로 절대 올리면 안 됨
+.env
+.streamlit/secrets.toml
+
+# 가상환경, 캐시
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# 원본 자료와 중간 산출물 (배포에는 mychroma 만 있으면 됨)
+data/
+jsonl/
